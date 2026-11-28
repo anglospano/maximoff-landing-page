@@ -64,25 +64,26 @@
 <!-- ===== ENCABEZADO ===== -->
 <header class="fixed inset-x-0 top-0 z-50 border-b border-layer2 bg-base/95 backdrop-blur-xl">
   <div class="wrap flex h-20 items-center justify-between gap-4">
-    <a href="./" class="flex items-center gap-3">
+    <a href="./" class="flex shrink-0 items-center gap-3">
       <span class="flex h-11 items-center rounded-xl bg-white px-2.5 shadow-[0_0_20px_rgba(229,9,20,0.35)]">
         <img src="assets/img/logo-maximoff.png" alt="Fundación Maximoff" class="h-7 w-auto" width="117" height="28">
       </span>
-      <span class="hidden font-display text-lg font-bold uppercase leading-tight sm:block">Fundación Maximoff</span>
+      <span class="hidden font-display text-lg font-bold uppercase leading-tight sm:block lg:hidden xl:block">Fundación Maximoff</span>
     </a>
     <nav class="hidden items-center gap-1 rounded-full border border-line/40 bg-layer1/80 p-1.5 lg:flex" aria-label="Principal">
-      <a class="nav-link" href="#nosotros">Quiénes somos</a>
-      <a class="nav-link" href="#lineas">Líneas de trabajo</a>
-      <a class="nav-link" href="#metas">Metas</a>
-      <a class="nav-link" href="#voluntariado">Voluntariado</a>
-      <a class="nav-link" href="#contacto">Contacto</a>
-      <a class="nav-link" href="rte/">Transparencia</a>
+      <a class="nav-link whitespace-nowrap" href="#nosotros">Quiénes somos</a>
+      <a class="nav-link whitespace-nowrap" href="#lineas">Líneas de trabajo</a>
+      <a class="nav-link whitespace-nowrap" href="#metas">Metas</a>
+      <a class="nav-link whitespace-nowrap" href="#voluntariado">Voluntariado</a>
+      <a class="nav-link whitespace-nowrap" href="#contacto">Contacto</a>
+      <a class="nav-link whitespace-nowrap" href="rte/">Transparencia</a>
     </nav>
     <div class="flex items-center gap-2">
-      <a href="tel:106" class="chip hidden border-primary/40 bg-primary/10 text-primary-soft sm:inline-flex">
+      <a href="tel:106" class="chip hidden whitespace-nowrap border-primary/40 bg-primary/10 text-primary-soft sm:inline-flex lg:hidden 2xl:inline-flex">
         <span class="h-2 w-2 animate-pulse rounded-full bg-primary"></span>Línea 106 Cali · 24/7
       </a>
-      <a href="rte/" class="btn-primary !px-4 !py-2 lg:hidden">Transparencia</a>
+      <a href="rte/" class="btn-ghost hidden !px-4 !py-2 sm:inline-flex lg:hidden">Transparencia</a>
+      <a href="https://vaki.co/vaki/entornos-laborales-que-cuidan" class="btn-primary whitespace-nowrap !px-5 !py-2.5 text-lg font-bold uppercase tracking-wide shadow-[0_0_24px_rgba(229,9,20,0.45)]" target="_blank" rel="noopener" aria-label="Dona a la Fundación Maximoff en Vaki (se abre en otra pestaña)"><span class="icon">volunteer_activism</span>Dona</a>
     </div>
   </div>
 </header>
