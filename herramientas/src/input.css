@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  html { scroll-behavior: smooth; scroll-padding-top: 8.5rem; }
   body { @apply bg-base text-ink font-sans antialiased; }
   ::selection { @apply bg-primary text-white; }
   h1, h2, h3 { @apply font-display tracking-tight; }
