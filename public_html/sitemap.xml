@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fundmaximoff.org/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://fundmaximoff.org/rte/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://fundmaximoff.org/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://fundmaximoff.org/nosotros/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://fundmaximoff.org/programas/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://fundmaximoff.org/novedades/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://fundmaximoff.org/contacto/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://fundmaximoff.org/rte/</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>

@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <!-- Íconos: solo se descargan los de icon_names (orden alfabético). Si usas un ícono nuevo, agrégalo aquí. -->
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&icon_names=badge,call,campaign,chat,diversity_3,download,emergency,favorite,flag,forum,gavel,groups,handshake,home,location_on,mail,picture_as_pdf,route,school,science,send,storefront,verified,volunteer_activism&display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&icon_names=apartment,arrow_forward,badge,call,campaign,chat,diversity_3,download,emergency,event,favorite,flag,forum,gavel,groups,handshake,home,location_on,mail,menu,picture_as_pdf,route,school,science,send,storefront,verified,volunteer_activism&display=block" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
 
   <script type="application/ld+json">
@@ -62,6 +62,8 @@
 </head>
 <body>
 
+<body>
+
 <!-- ===== ENCABEZADO ===== -->
 <header class="fixed inset-x-0 top-0 z-50 border-b border-layer2 bg-base/95 backdrop-blur-xl">
   <div class="border-b border-layer2 bg-[#0A0B0D]">
@@ -89,17 +91,27 @@
       <span class="hidden font-display text-lg font-bold uppercase leading-tight sm:block lg:hidden xl:block">Fundación Maximoff</span>
     </a>
     <nav class="hidden items-center gap-1 rounded-full border border-line/40 bg-layer1/80 p-1.5 lg:flex" aria-label="Principal">
-      <a class="nav-link whitespace-nowrap" href="#nosotros">Quiénes somos</a>
-      <a class="nav-link whitespace-nowrap" href="#lineas">Líneas de trabajo</a>
-      <a class="nav-link whitespace-nowrap" href="#metas">Metas</a>
-      <a class="nav-link whitespace-nowrap" href="#contacto">Contacto</a>
+      <a class="nav-link whitespace-nowrap" href="nosotros/">Quiénes somos</a>
+      <a class="nav-link whitespace-nowrap" href="programas/">Programas</a>
+      <a class="nav-link whitespace-nowrap" href="novedades/">Novedades</a>
       <a class="nav-link whitespace-nowrap" href="rte/">Transparencia</a>
+      <a class="nav-link whitespace-nowrap" href="contacto/">Contacto</a>
     </nav>
     <div class="flex items-center gap-2">
       <a href="tel:106" class="chip hidden whitespace-nowrap border-primary/40 bg-primary/10 text-primary-soft sm:inline-flex lg:hidden 2xl:inline-flex">
         <span class="h-2 w-2 animate-pulse rounded-full bg-primary"></span>Línea 106 Cali · 24/7
       </a>
-      <a href="rte/" class="btn-ghost hidden !px-4 !py-2 sm:inline-flex lg:hidden">Transparencia</a>
+      <details class="relative lg:hidden">
+        <summary class="btn-ghost cursor-pointer list-none !px-3 !py-2.5" aria-label="Abrir el menú"><span class="icon">menu</span></summary>
+        <nav class="absolute right-0 top-full mt-2 w-60 rounded-2xl border border-line bg-layer1 p-2 shadow-[0_20px_40px_rgba(0,0,0,0.5)]" aria-label="Menú">
+          <a class="block rounded-xl px-4 py-3 text-sm font-semibold bg-layer2 text-ink" href="">Inicio</a>
+          <a class="block rounded-xl px-4 py-3 text-sm font-semibold text-muted hover:bg-highlight hover:text-ink" href="nosotros/">Quiénes somos</a>
+          <a class="block rounded-xl px-4 py-3 text-sm font-semibold text-muted hover:bg-highlight hover:text-ink" href="programas/">Programas</a>
+          <a class="block rounded-xl px-4 py-3 text-sm font-semibold text-muted hover:bg-highlight hover:text-ink" href="novedades/">Novedades</a>
+          <a class="block rounded-xl px-4 py-3 text-sm font-semibold text-muted hover:bg-highlight hover:text-ink" href="rte/">Transparencia</a>
+          <a class="block rounded-xl px-4 py-3 text-sm font-semibold text-muted hover:bg-highlight hover:text-ink" href="contacto/">Contacto</a>
+        </nav>
+      </details>
       <a href="https://vaki.co/vaki/entornos-laborales-que-cuidan" class="btn-primary whitespace-nowrap !px-5 !py-2.5 text-lg font-bold uppercase tracking-wide shadow-[0_0_24px_rgba(229,9,20,0.45)]" target="_blank" rel="noopener" aria-label="Dona a la Fundación Maximoff en Vaki (se abre en otra pestaña)"><span class="icon normal-case tracking-normal">volunteer_activism</span>Dona</a>
     </div>
   </div>
@@ -143,129 +155,33 @@
     </div>
   </section>
 
-  <!-- ===== QUIÉNES SOMOS: MISIÓN Y VISIÓN ===== -->
+  <!-- ===== QUIÉNES SOMOS (RESUMEN) ===== -->
   <section id="nosotros" class="wrap py-16 md:py-24">
     <div class="grid items-start gap-10 lg:grid-cols-2">
       <div>
         <p class="eyebrow">Quiénes somos</p>
-        <h2 class="mt-2 text-3xl font-bold md:text-4xl">Salud mental, prevención del suicidio e inclusión en Cali</h2>
-        <p class="mt-4 text-lg text-muted">
-          La Fundación Maximoff (FUNDMAXIMOFF) es una entidad sin ánimo de lucro con personería jurídica propia,
-          constituida el 23 de septiembre de 2026 e inscrita en la Cámara de Comercio de Cali.
-          Trabajamos en Santiago de Cali y su región, de la mano de la institucionalidad pública de la ciudad.
-        </p>
+        <h2 class="mt-2 text-3xl font-bold md:text-4xl">Una fundación caleña por la salud mental</h2>
+        <p class="mt-4 text-lg text-muted">La Fundación Maximoff es una entidad sin ánimo de lucro de Santiago de Cali. Promovemos la salud mental, prevenimos la conducta suicida y fortalecemos la autonomía integral de las personas con discapacidad, sus cuidadores y las poblaciones en condición de vulnerabilidad.</p>
+        <a href="nosotros/" class="btn-primary mt-8"><span class="icon">arrow_forward</span>Conoce la fundación</a>
       </div>
-      <div class="grid gap-5">
-        <article class="card relative overflow-hidden">
-          <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-          <h3 class="font-display text-xl font-bold">Misión</h3>
-          <p class="mt-3 text-muted">
-            Promover la salud mental, prevenir la conducta suicida y fortalecer la autonomía integral e interdisciplinaria
-            de las personas con discapacidad, de sus cuidadores y de las poblaciones en condición de vulnerabilidad de
-            Santiago de Cali y su región: la comunidad LGBTIQ+, las mujeres, los grupos étnicos, las infancias, las juventudes,
-            las personas en la vejez, las personas en situación de pobreza, las víctimas del conflicto armado y las minorías
-            religiosas. Hacerlo mediante la investigación científica, comunidades y canales digitales de atención con enfoque
-            humano, contenido multidisciplinario en redes sociales, el emprendimiento y la inclusión socioeconómica, en el marco
-            de la Ley 2460 de 2025, el Decreto 729 de 2025 y el Acuerdo 0501 de 2021 de Cali, y de las normas de salud mental
-            laboral: el Decreto 728 de 2025 y las Resoluciones 2764 de 2022, 3077 de 2022 y 5137 de 2024.
-          </p>
-        </article>
-        <article class="card">
-          <h3 class="font-display text-xl font-bold">Visión</h3>
-          <p class="mt-3 text-muted">
-            Consolidarse, en cinco años, como una organización de referencia en Santiago de Cali y en Colombia en la aplicación
-            territorial de la Ley 2460 de 2025, el Decreto 729 de 2025 y el Acuerdo 0501 de 2021, y en la promoción de entornos
-            laborales protectores de la salud mental; reconocida como actor de la Red Mixta Nacional y Territorial de Salud Mental,
-            como Organización de Base Comunitaria autorizada por la Secretaría de Salud Pública de Cali y como socia estratégica
-            de la ONU y sus agencias, por el rigor de su investigación científica, la calidad de sus comunidades digitales y
-            presenciales y el impacto verificable de sus programas en la salud mental y la autonomía de las poblaciones que acompaña.
-          </p>
-        </article>
+      <div class="grid gap-4">
+        <div class="card flex gap-4 !p-5"><span class="icon text-2xl text-primary">apartment</span><p class="text-muted"><strong class="text-ink">Entidad sin ánimo de lucro</strong> con personería jurídica propia, NIT 902.109.154-8.</p></div>
+        <div class="card flex gap-4 !p-5"><span class="icon text-2xl text-primary">event</span><p class="text-muted"><strong class="text-ink">Constituida el 23 de septiembre de 2026</strong> e inscrita en la Cámara de Comercio de Cali.</p></div>
+        <div class="card flex gap-4 !p-5"><span class="icon text-2xl text-primary">verified</span><p class="text-muted"><strong class="text-ink">Solicitud de calificación en el Régimen Tributario Especial</strong> presentada a la DIAN el 19 de noviembre de 2026.</p></div>
       </div>
     </div>
   </section>
 
-  <!-- ===== VALORES ===== -->
-  <section id="valores" class="border-y border-layer2 bg-[#131417]">
+  <!-- ===== PROGRAMAS (DESTACADOS) ===== -->
+  <section id="programas" class="border-y border-layer2 bg-[#131417]">
     <div class="wrap py-16 md:py-24">
-      <div class="max-w-2xl">
-        <p class="eyebrow">Valores</p>
-        <h2 class="mt-2 text-3xl font-bold md:text-4xl">Lo que guía nuestro trabajo</h2>
+      <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+        <div class="max-w-2xl">
+          <p class="eyebrow">Programas</p>
+          <h2 class="mt-2 text-3xl font-bold md:text-4xl">Lo que proponemos</h2>
+        </div>
+        <a href="programas/" class="btn-ghost shrink-0"><span class="icon">arrow_forward</span>Ver los diez programas</a>
       </div>
-      <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        <article class="card">
-          <span class="icon text-2xl text-primary">favorite</span>
-          <h3 class="mt-3 font-display text-lg font-bold">Dignidad e igualdad</h3>
-          <p class="mt-2 text-muted">Reconocemos el valor de cada persona, sin discriminación por discapacidad, salud mental, orientación sexual, identidad de género, etnia, credo o clase social.</p>
-        </article>
-        <article class="card">
-          <span class="icon text-2xl text-primary">science</span>
-          <h3 class="mt-3 font-display text-lg font-bold">Rigor científico</h3>
-          <p class="mt-2 text-muted">Basamos lo que hacemos en la evidencia disponible, en una práctica humanizada y en métodos adaptados al territorio.</p>
-        </article>
-        <article class="card">
-          <span class="icon text-2xl text-primary">diversity_3</span>
-          <h3 class="mt-3 font-display text-lg font-bold">Arraigo comunitario</h3>
-          <p class="mt-2 text-muted">Queremos ganarnos el reconocimiento de la comunidad trabajando cerca de ella, en cada barrio y corregimiento.</p>
-        </article>
-        <article class="card">
-          <span class="icon text-2xl text-primary">verified</span>
-          <h3 class="mt-3 font-display text-lg font-bold">Transparencia</h3>
-          <p class="mt-2 text-muted">Manejamos los recursos públicos y privados de forma clara y auditable, con participación real de la sociedad civil.</p>
-        </article>
-        <article class="card">
-          <span class="icon text-2xl text-primary">badge</span>
-          <h3 class="mt-3 font-display text-lg font-bold">Consentimiento y confidencialidad</h3>
-          <p class="mt-2 text-muted">Protegemos la intimidad y los datos personales de quienes participan, en espacios presenciales y virtuales.</p>
-        </article>
-        <article class="card">
-          <span class="icon text-2xl text-primary">handshake</span>
-          <h3 class="mt-3 font-display text-lg font-bold">Corresponsabilidad</h3>
-          <p class="mt-2 text-muted">Unimos al Estado, la empresa, la academia y la ciudadanía para transformar lo que afecta la salud mental, con enfoque biopsicosocial.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== POBLACIÓN (igual al artículo 4, Objeto, de los estatutos) ===== -->
-  <section id="poblacion" class="wrap py-16 md:py-24">
-    <div class="grid items-start gap-10 lg:grid-cols-[1fr_1.3fr]">
-      <div>
-        <p class="eyebrow">A quién acompañamos</p>
-        <h2 class="mt-2 text-3xl font-bold md:text-4xl">Nuestra población</h2>
-        <p class="mt-4 text-muted">Trabajamos en Santiago de Cali y su región con las poblaciones que define nuestro objeto social.</p>
-      </div>
-      <div class="card !p-6">
-        <div class="flex items-center gap-4"><span class="icon text-2xl text-primary">diversity_3</span><p class="font-display text-lg font-bold text-ink">Poblaciones que acompañamos</p></div>
-        <ul class="mt-5 flex flex-wrap gap-2">
-          <li class="chip border-line bg-layer2 text-ink">Personas con discapacidad</li>
-          <li class="chip border-line bg-layer2 text-ink">Cuidadores de personas con discapacidad</li>
-          <li class="chip border-line bg-layer2 text-ink">Comunidad LGBTIQ+</li>
-          <li class="chip border-line bg-layer2 text-ink">Mujeres</li>
-          <li class="chip border-line bg-layer2 text-ink">Grupos étnicos</li>
-          <li class="chip border-line bg-layer2 text-ink">Infancias</li>
-          <li class="chip border-line bg-layer2 text-ink">Juventudes</li>
-          <li class="chip border-line bg-layer2 text-ink">Personas en la vejez</li>
-          <li class="chip border-line bg-layer2 text-ink">Personas en situación de pobreza</li>
-          <li class="chip border-line bg-layer2 text-ink">Víctimas del conflicto armado</li>
-          <li class="chip border-line bg-layer2 text-ink">Minorías religiosas</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== LÍNEAS DE TRABAJO ===== -->
-  <section id="lineas" class="border-y border-layer2 bg-[#131417]">
-    <div class="wrap py-16 md:py-24">
-      <div class="max-w-2xl">
-        <p class="eyebrow">Líneas de trabajo</p>
-        <h2 class="mt-2 text-3xl font-bold md:text-4xl">Lo que proponemos</h2>
-        <p class="mt-3 text-muted">
-          Estas son las líneas de nuestro plan institucional. Las estamos poniendo en marcha paso a paso; varias dependen
-          de alianzas con entidades públicas que todavía están en gestión.
-        </p>
-      </div>
-
       <div class="mt-10 grid gap-5 md:grid-cols-2">
         <article class="card relative overflow-hidden transition hover:border-primary/60">
           <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
@@ -281,45 +197,9 @@
         </article>
         <article class="card relative overflow-hidden transition hover:border-primary/60">
           <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-          <span class="chip border-primary/40 bg-primary/10 text-primary-soft"><span class="icon text-base">route</span>Orientación</span>
-          <h3 class="mt-4 text-2xl font-bold">Triage virtual de urgencias psiquiátricas</h3>
-          <p class="mt-3 text-muted">Diseñar, junto con la Secretaría de Salud Pública y la red de IPS psiquiátricas de Cali, un esquema de triage virtual en Discord que oriente a cada persona hacia la atención que necesita. La atención clínica siempre la prestan las instituciones de salud habilitadas.</p>
-        </article>
-        <article class="card relative overflow-hidden transition hover:border-primary/60">
-          <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-          <span class="chip border-primary/40 bg-primary/10 text-primary-soft"><span class="icon text-base">gavel</span>Derechos</span>
-          <h3 class="mt-4 text-2xl font-bold">Acompañamiento jurídico virtual</h3>
-          <p class="mt-3 text-muted">Un canal en Discord con la Personería de Cali y la Superintendencia Nacional de Salud para orientar en tutelas, incidentes de desacato, derechos de petición y denuncias frente a las barreras de EPS e IPS en medicamentos y servicios de salud mental.</p>
-        </article>
-        <article class="card relative overflow-hidden transition hover:border-primary/60">
-          <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
           <span class="chip border-primary/40 bg-primary/10 text-primary-soft"><span class="icon text-base">handshake</span>Encuentro</span>
           <h3 class="mt-4 text-2xl font-bold">Talleres presenciales de tejido</h3>
           <p class="mt-3 text-muted">Talleres de tejido y manualidades en grupos pequeños, en comunas y corregimientos de Cali, como espacio de encuentro comunitario y factor protector de la salud mental.</p>
-        </article>
-        <article class="card relative overflow-hidden transition hover:border-primary/60">
-          <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-          <span class="chip border-primary/40 bg-primary/10 text-primary-soft"><span class="icon text-base">groups</span>Comunidad</span>
-          <h3 class="mt-4 text-2xl font-bold">Salud mental comunitaria</h3>
-          <p class="mt-3 text-muted">Tramitar la autorización como Organización de Base Comunitaria y celebrar acuerdos de voluntades con Empresas Sociales del Estado e IPS para apoyar el Plan de Intervenciones Colectivas en salud mental comunitaria.</p>
-        </article>
-        <article class="card relative overflow-hidden transition hover:border-primary/60">
-          <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-          <span class="chip border-primary/40 bg-primary/10 text-primary-soft"><span class="icon text-base">storefront</span>Inclusión</span>
-          <h3 class="mt-4 text-2xl font-bold">Fondo municipal y emprendimiento</h3>
-          <p class="mt-3 text-muted">Impulsar ante el Concejo la creación del Fondo Municipal de Protección y Apoyo a Personas con Discapacidad y sus Cuidadores (artículo 13 de la Ley 2456 de 2025) y organizar ferias de emprendimiento con acompañamiento técnico y gestión de capital semilla.</p>
-        </article>
-        <article class="card relative overflow-hidden transition hover:border-primary/60">
-          <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-          <span class="chip border-primary/40 bg-primary/10 text-primary-soft"><span class="icon text-base">home</span>Inclusión</span>
-          <h3 class="mt-4 text-2xl font-bold">Superación de la pobreza y vivienda digna</h3>
-          <p class="mt-3 text-muted">Propuestas para la superación de la pobreza y el acceso a una vivienda digna de las poblaciones en condición de vulnerabilidad que acompañamos.</p>
-        </article>
-        <article class="card relative overflow-hidden transition hover:border-primary/60">
-          <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-          <span class="chip border-primary/40 bg-primary/10 text-primary-soft"><span class="icon text-base">school</span>Sensibilización</span>
-          <h3 class="mt-4 text-2xl font-bold">Colegios, universidades y empresas</h3>
-          <p class="mt-3 text-muted">Jornadas voluntarias de sensibilización en salud mental, en alianza con la Secretaría de Educación, el Ministerio del Trabajo, la Cámara de Comercio de Cali y la Superintendencia de Industria y Comercio.</p>
         </article>
         <article class="card relative overflow-hidden transition hover:border-primary/60">
           <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
@@ -328,66 +208,31 @@
           <p class="mt-3 text-muted">Servicios psicosociales para empresas públicas y privadas, en desarrollo del deber de bienestar y salud mental laboral del artículo 9 de la Ley 2460 de 2025 y del Decreto 728 de 2025, con los referentes técnicos de la Resolución 2764 de 2022.</p>
         </article>
       </div>
-
-      <p class="mt-8 max-w-3xl text-sm text-muted">
-        Con cargo exclusivo a donaciones, y solo cuando existan, también proponemos financiar tratamientos psiquiátricos y
-        neurológicos no cubiertos por el Plan de Beneficios en Salud y matrículas académicas para personas de las poblaciones
-        de nuestro objeto social en condición de pobreza en Cali.
-      </p>
     </div>
   </section>
 
-  <!-- ===== METAS ===== -->
-  <section id="metas" class="wrap py-16 md:py-24">
-    <div class="max-w-3xl">
-      <p class="eyebrow">Hoja de ruta 2026 a 2028</p>
-      <h2 class="mt-2 text-3xl font-bold md:text-4xl">En qué nos queremos convertir</h2>
-      <p class="mt-3 text-muted">
-        Tenemos tres metas institucionales. Son metas, no logros: cada una depende de convocatorias, requisitos y decisiones
-        de las autoridades competentes, y de que demostremos trabajo real con la comunidad.
-      </p>
-    </div>
-
-    <div class="mt-10 grid gap-5 lg:grid-cols-3">
-      <article class="card relative overflow-hidden">
-        <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-        <span class="font-display text-4xl font-bold text-primary">1</span>
-        <h3 class="mt-3 text-xl font-bold">Actor de la Red Mixta Territorial de Salud Mental de Cali</h3>
-        <p class="mt-3 text-muted">Participar en la Red que crean el artículo 25 de la Ley 2460 de 2025 y el Decreto 729 de 2025, aportando la voz de las personas con discapacidad y sus cuidadores, el enfoque diferencial y la lucha contra el estigma.</p>
-        <p class="mt-4 text-sm text-muted"><strong class="text-ink">Estado:</strong> la reglamentación de la Red está en proyecto; nos inscribiremos cuando se abra la convocatoria en Cali.</p>
-      </article>
-      <article class="card relative overflow-hidden">
-        <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-        <span class="font-display text-4xl font-bold text-primary">2</span>
-        <h3 class="mt-3 text-xl font-bold">Organización de Base Comunitaria autorizada</h3>
-        <p class="mt-3 text-muted">Obtener la autorización de la Secretaría de Salud Pública Municipal según la Resolución 2628 de 2025, para desarrollar acciones comunitarias como educación para la salud, grupos de apoyo, redes comunitarias y canalización hacia los servicios.</p>
-        <p class="mt-4 text-sm text-muted"><strong class="text-ink">Estado:</strong> preparamos la solicitud para 2027, cuando tengamos nuestros primeros estados financieros anuales y un año de trabajo comunitario documentado.</p>
-      </article>
-      <article class="card relative overflow-hidden">
-        <span class="absolute inset-x-0 top-0 h-1 bg-primary"></span>
-        <span class="font-display text-4xl font-bold text-primary">3</span>
-        <h3 class="mt-3 text-xl font-bold">Socio del sistema de Naciones Unidas</h3>
-        <p class="mt-3 text-muted">Registrarnos en el UN Partner Portal y construir la experiencia y las políticas de protección que piden las agencias de Naciones Unidas para trabajar con organizaciones locales.</p>
-        <p class="mt-4 text-sm text-muted"><strong class="text-ink">Estado:</strong> en preparación, empezando por nuestras políticas de salvaguarda y protección contra la explotación y el abuso.</p>
-      </article>
-    </div>
-
-    <div class="mt-10 rounded-2xl border border-line/70 bg-layer1 p-6 md:p-8">
-      <div class="flex items-center gap-3">
-        <span class="icon text-2xl text-primary">gavel</span>
-        <h3 class="font-display text-lg font-bold">Nuestro marco normativo</h3>
+  <!-- ===== NOVEDADES (ÚLTIMAS) ===== -->
+  <section id="novedades" class="wrap py-16 md:py-24">
+    <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+      <div>
+        <p class="eyebrow">Novedades</p>
+        <h2 class="mt-2 text-3xl font-bold md:text-4xl">Lo más reciente</h2>
       </div>
-      <p class="mt-3 text-muted">Las normas que cita nuestro objeto social (artículo 4 de los estatutos):</p>
-      <ul class="mt-4 flex flex-wrap gap-2">
-        <li class="chip border-line bg-layer2 text-ink">Ley 2460 de 2025</li>
-        <li class="chip border-line bg-layer2 text-ink">Ley 2456 de 2025</li>
-        <li class="chip border-line bg-layer2 text-ink">Decreto 728 de 2025</li>
-        <li class="chip border-line bg-layer2 text-ink">Resolución 2764 de 2022 del Ministerio del Trabajo</li>
-        <li class="chip border-line bg-layer2 text-ink">Resolución 2628 de 2025 del Ministerio de Salud y Protección Social</li>
-        <li class="chip border-line bg-layer2 text-ink">Ley 1641 de 2013</li>
-        <li class="chip border-line bg-layer2 text-ink">Ley 1850 de 2017</li>
-        <li class="chip border-line bg-layer2 text-ink">Ley 1098 de 2006</li>
-      </ul>
+      <a href="novedades/" class="btn-ghost shrink-0"><span class="icon">arrow_forward</span>Ver todas las novedades</a>
+    </div>
+    <div class="mt-10 grid gap-5 md:grid-cols-3">
+        <article class="card">
+          <p class="flex items-center gap-2 text-sm font-semibold text-primary-soft"><span class="icon text-base">event</span><time datetime="2026-11-19">19 de noviembre de 2026</time></p>
+          <h3 class="mt-2 text-lg font-bold">Solicitamos la calificación en el Régimen Tributario Especial</h3>
+        </article>
+        <article class="card">
+          <p class="flex items-center gap-2 text-sm font-semibold text-primary-soft"><span class="icon text-base">event</span><time datetime="2026-11">Noviembre de 2026</time></p>
+          <h3 class="mt-2 text-lg font-bold">Abrimos nuestros canales digitales y nuestra campaña de donaciones</h3>
+        </article>
+        <article class="card">
+          <p class="flex items-center gap-2 text-sm font-semibold text-primary-soft"><span class="icon text-base">event</span><time datetime="2026-11-11">11 de noviembre de 2026</time></p>
+          <h3 class="mt-2 text-lg font-bold">La Asamblea General aprobó la reforma de estatutos</h3>
+        </article>
     </div>
   </section>
 
@@ -407,6 +252,7 @@
   <section id="contacto" class="wrap py-16 md:py-24">
     <p class="eyebrow">Contacto</p>
     <h2 class="mt-2 text-3xl font-bold md:text-4xl">Hablemos</h2>
+    <p class="mt-3 text-muted">Más canales en la página de <a class="font-semibold text-primary-soft hover:underline" href="contacto/">contacto y redes sociales</a>.</p>
     <div class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
       <div class="card"><span class="icon text-2xl text-primary">mail</span><p class="mt-3 font-display font-bold">Correo</p><a class="break-all text-muted hover:text-ink" href="mailto:jasongomez@fundmaximoff.org">jasongomez@fundmaximoff.org</a></div>
       <div class="card"><a href="https://wa.me/573107388347" target="_blank" rel="noopener" aria-label="Escribir a la Fundación Maximoff por WhatsApp (se abre en otra pestaña)" title="Escribir por WhatsApp" class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-primary shadow-[0_6px_20px_rgba(229,9,20,0.35)] transition hover:-translate-y-0.5 hover:bg-primary-hover"><img src="assets/img/redes/whatsapp.svg" alt="" width="24" height="24" class="h-6 w-6"></a><p class="mt-3 font-display font-bold">WhatsApp</p></div>
@@ -427,9 +273,10 @@
       <div>
         <p class="text-xs font-bold uppercase tracking-[0.08em] text-ink">La fundación</p>
         <ul class="mt-3 space-y-2 text-sm text-muted">
-          <li><a class="hover:text-ink" href="#nosotros">Quiénes somos</a></li>
-          <li><a class="hover:text-ink" href="#lineas">Líneas de trabajo</a></li>
-          <li><a class="hover:text-ink" href="#metas">Metas</a></li>
+          <li><a class="hover:text-ink" href="nosotros/">Quiénes somos</a></li>
+          <li><a class="hover:text-ink" href="programas/">Programas</a></li>
+          <li><a class="hover:text-ink" href="novedades/">Novedades</a></li>
+          <li><a class="hover:text-ink" href="contacto/">Contacto</a></li>
         </ul>
       </div>
       <div>
