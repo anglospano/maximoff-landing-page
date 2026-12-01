@@ -70,6 +70,14 @@
   ]
 }
   </script>
+  <!-- Etiqueta de Google (Google Ads AW-18606432100): mide la conversión "Clic en Donar (Vaki)" -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18606432100"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18606432100');
+  </script>
 </head>
 <body>
 
@@ -243,5 +251,15 @@
   </div>
 </footer>
 
+<!-- Conversión "Clic en Donar (Vaki)": se registra al hacer clic en los botones .js-donar (Vaki abre en otra pestaña) -->
+<script>
+  document.querySelectorAll('.js-donar').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', { send_to: 'AW-18606432100/GqN5CJ_ElcMdEOS-nqhF', transport_type: 'beacon' });
+      }
+    });
+  });
+</script>
 </body>
 </html>
