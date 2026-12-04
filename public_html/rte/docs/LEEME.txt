@@ -1,11 +1,15 @@
-Sube aquí los PDF con estos nombres exactos (la página ya los enlaza):
+Un PDF por documento, con estos nombres exactos (la página rte/ ya los enlaza):
 
   formato-5245.pdf
-  constitucion-y-estatutos.pdf
+  certificacion-requisitos-rte.pdf
+  acta-constitucion.pdf
+  estatutos.pdf
+  acta-001-reforma-estatutos.pdf
+  acta-002-autorizacion-rte.pdf
   certificado-existencia-representacion.pdf
-  acta-reforma-autorizacion-rte.pdf
   estado-situacion-financiera-apertura.pdf
   certificacion-antecedentes-caducidad.pdf
 
-NO subir los certificados de antecedentes de la Policía (datos personales).
+NO subir los certificados de antecedentes de la Policía ni copias de cédulas.
+Tapar cédulas y fotos de terceros (secretaria, contadora) antes de subir.
 Este archivo no se sube al hosting (el deploy lo excluye).
