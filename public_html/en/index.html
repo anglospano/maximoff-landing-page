@@ -283,5 +283,15 @@
     });
   });
 </script>
+<!-- Conversión "Unirse a la comunidad": clic en Discord o en el canal de WhatsApp (abren en otra pestaña) -->
+<script>
+  document.querySelectorAll('a[href*="discord.com/"], a[href*="whatsapp.com/channel/"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (typeof gtag === 'function') {
+        gtag('event', 'conversion', { send_to: 'AW-18606432100/0nANCIa78sodEOS-nqhF', transport_type: 'beacon' });
+      }
+    });
+  });
+</script>
 </body>
 </html>
